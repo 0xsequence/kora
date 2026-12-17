@@ -9,6 +9,7 @@ overrides:
   body-parser@>=2.0.0 <2.4.0: ^2.4.0
   ws@>=8.0.0 <8.21.0: ^8.21.0
   proxy-addr@>=2.0.0 <2.0.8: ^2.0.8
+  zod: 4.6.7
 
 importers:
 
@@ -830,8 +831,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  zod@3.25.76:
-    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -1326,11 +1327,11 @@ snapshots:
 
   '@x402/core@2.0.0':
     dependencies:
-      zod: 3.25.76
+      zod: 4.6.7
 
   '@x402/core@2.6.0':
     dependencies:
-      zod: 3.25.76
+      zod: 4.6.7
 
   '@x402/svm@2.6.0(@solana/kit@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.2)(ws@8.23.1(bufferutil@4.0.9)(utf-8-validate@5.0.10)))(@solana/sysvars@2.3.0(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.2))':
     dependencies:
@@ -1734,4 +1735,4 @@ snapshots:
       bufferutil: 4.0.9
       utf-8-validate: 5.0.10
 
-  zod@3.25.76: {}
+  zod@4.6.7: {}
