@@ -2,7 +2,8 @@
 ignore = [
     # rsa has no patched release; reached via solana-keychain/jsonwebtoken.
     "RUSTSEC-2023-0071",
-    # rustls-webpki 0.101.x is pinned by the transitive rustls 0.21 TLS stack.
+    # rustls 0.21 / rustls-webpki 0.101.x remain only through aws-smithy-http-client
+    # (hyper-rustls 0.24, solana-keychain 1.4.0 -> aws-config); jsonrpsee no longer pulls them.
     "RUSTSEC-2026-0104",
     # rustls-webpki 0.101.x is pinned by the transitive rustls 0.21 TLS stack.
     "RUSTSEC-2026-0098",
@@ -11,8 +12,8 @@ ignore = [
     # rkyv is an inactive optional dependency of rust_decimal; Kora does not enable its
     # rkyv features.
     "RUSTSEC-2026-0235",
-    # h2 0.3.x has no patched release and is pinned by hyper 0.14 (jsonrpsee 0.16) and by
-    # the optional hyper-014 path in aws-smithy-http-client. h2 0.4.x is on the patched
-    # 0.4.16; drop this once jsonrpsee moves to hyper 1.x.
+    # h2 0.3.x has no patched release and is pinned by hyper 0.14 through the hyper-014 path
+    # in aws-smithy-http-client (solana-keychain 1.4.0 -> aws-config). The RPC server stack
+    # (jsonrpsee 0.26) is on hyper 1 / h2 0.4.x, which is on the patched 0.4.16.
     "RUSTSEC-2026-0258",
 ]
