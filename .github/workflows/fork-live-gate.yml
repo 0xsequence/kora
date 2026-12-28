@@ -23,7 +23,7 @@ jobs:
               return;
             }
 
-            if (!pr.head.repo?.fork) {
+            if (!pr.head.repo?.fork || pr.head.repo.full_name === pr.base.repo.full_name) {
               core.info("Internal PR detected; fork live gate is not required.");
               return;
             }
