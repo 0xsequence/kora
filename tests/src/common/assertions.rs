@@ -1,5 +1,5 @@
 use anyhow::Error as AnyhowError;
-use jsonrpsee::core::Error as RpcError;
+use jsonrpsee::core::ClientError as RpcError;
 use serde_json::Value;
 use solana_sdk::signature::Signature;
 use std::str::FromStr;
